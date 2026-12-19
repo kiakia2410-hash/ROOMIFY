@@ -73,7 +73,7 @@ roomify-booking/
 ![Form Peminjaman](peminjaman.jpg)
 
 ### Video Tutorial
-Tautan video: (akan ditambahkan setelah video selesai dibuat)
+Tautan video: https://drive.google.com/drive/folders/1Tnpi1YVL6_4TLj-aAF610pQXmVYou07r?usp=drive_link
 
 ## Catatan Penggunaan
 Data ruangan dan jadwal pada `data/ruangan.json` merupakan data contoh/simulasi, bukan data resmi kampus. Pengajuan yang dibuat di website tersimpan di localStorage browser dan tidak dikirim ke pengelola kampus. Jika ingin menggunakan data nyata, sesuaikan isi JSON dan prosedur peminjaman dengan ketentuan institusi.
